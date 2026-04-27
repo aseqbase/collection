@@ -1,0 +1,10 @@
+{
+    "Image":"plugin",
+    "Name":"Collection",
+    "Description":"To add Collection modules",
+    "Access": 900000000,
+    "Reference": "aseqbase/collection",
+    "PreInstalls": [],
+    "PostInstalls": [],
+    "MetaData":[]
+}
